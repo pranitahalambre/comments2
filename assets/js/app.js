@@ -289,7 +289,7 @@ function onRemove(element) {
     );
 
     Swal.fire({
-        title: 'Delete Comment?',
+        title: 'Are you sure,you want to delete this comment',
         text: 'This action cannot be undone.',
         icon: 'warning',
         showCancelButton: true,
@@ -334,12 +334,6 @@ function onRemove(element) {
     });
 }
 
-commentForm.addEventListener(
-    'submit',
-    onCommentSubmit
-);
+commentForm.addEventListener('submit',onCommentSubmit);
 
-updateCommentBtn.addEventListener(
-    'click',
-    onCommentUpdate
-);
+updateCommentBtn.addEventListener('click',onCommentUpdate);
