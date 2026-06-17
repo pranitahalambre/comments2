@@ -1,0 +1,218 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+    min-height: 100vh;
+    color: #1f2937;
+}
+
+
+.form-card {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.form-card .card-body {
+    padding: 2rem;
+}
+
+
+.form-card h2 {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+.form-card p {
+    font-size: 0.95rem;
+}
+
+
+.form-group label {
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+
+.form-control {
+    height: 52px;
+    border: 1px solid #dbe4f0;
+    border-radius: 14px;
+    padding: 0 16px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+textarea.form-control {
+    min-height: 130px;
+    padding-top: 14px;
+    resize: none;
+}
+
+.form-control:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+
+.custom-btn {
+    height: 52px;
+    border-radius: 14px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4f46e5, #4338ca);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    border: none;
+}
+
+
+#commentContainer .card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    background: #ffffff;
+}
+
+#commentContainer .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+}
+
+#commentContainer .card-header {
+    border-bottom: none;
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    padding: 1rem;
+}
+
+#commentContainer .card-header h6 {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+
+#commentContainer .card-body {
+    padding: 1.4rem;
+}
+
+#commentContainer .card-body h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+#commentContainer .card-body p {
+    color: #6b7280;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+#commentContainer .card-footer {
+    background: #ffffff;
+    border-top: 1px solid #eef2f7;
+    padding: 1rem;
+}
+
+#commentContainer .btn-sm {
+    border-radius: 10px;
+    padding: 0.45rem 1rem;
+    font-weight: 500;
+}
+
+.spinner-overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: 9999;
+}
+
+.spinner-border {
+    width: 4rem;
+    height: 4rem;
+    border-width: 0.35rem;
+}
+
+
+.swal2-popup {
+    border-radius: 18px;
+    font-family: 'Poppins', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eef2ff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #6366f1;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #4f46e5;
+}
+
+
+@media (max-width: 768px) {
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .form-card .card-body {
+        padding: 1.5rem;
+    }
+
+    .custom-btn {
+        height: 48px;
+    }
+
+    #commentContainer .card-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #commentContainer .card-footer .btn {
+        width: 100%;
+    }
+}
